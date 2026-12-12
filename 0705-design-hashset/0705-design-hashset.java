@@ -13,8 +13,7 @@ class MyHashSet {
     }
     
     public boolean contains(int key) {
-        if(ans[key]==0) return false;
-        return true;
+        return ans[key]!=0;
     }
 }
 
