@@ -20,6 +20,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Ayushverma6157/LeetCode/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0518-coin-change-ii](https://github.com/Ayushverma6157/LeetCode/tree/main/0518-coin-change-ii/) | Medium |
 | [0705-design-hashset](https://github.com/Ayushverma6157/LeetCode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/Ayushverma6157/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/Ayushverma6157/LeetCode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/Ayushverma6157/LeetCode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1046-last-stone-weight](https://github.com/Ayushverma6157/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
@@ -39,6 +40,7 @@
 | [0217-contains-duplicate](https://github.com/Ayushverma6157/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Ayushverma6157/LeetCode/tree/main/0242-valid-anagram/) | Easy |
 | [0705-design-hashset](https://github.com/Ayushverma6157/LeetCode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/Ayushverma6157/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/Ayushverma6157/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -97,6 +99,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0705-design-hashset](https://github.com/Ayushverma6157/LeetCode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/Ayushverma6157/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Ayushverma6157/LeetCode/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -221,8 +224,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0705-design-hashset](https://github.com/Ayushverma6157/LeetCode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/Ayushverma6157/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0705-design-hashset](https://github.com/Ayushverma6157/LeetCode/tree/main/0705-design-hashset/) | Easy |
+| [0706-design-hashmap](https://github.com/Ayushverma6157/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 <!---LeetCode Topics End-->
