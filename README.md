@@ -21,6 +21,7 @@
 | [1046-last-stone-weight](https://github.com/Ayushverma6157/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/Ayushverma6157/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1701-average-waiting-time](https://github.com/Ayushverma6157/LeetCode/tree/main/1701-average-waiting-time/) | Medium |
+| [1929-concatenation-of-array](https://github.com/Ayushverma6157/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ayushverma6157/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Ayushverma6157/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ayushverma6157/LeetCode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -35,6 +36,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1701-average-waiting-time](https://github.com/Ayushverma6157/LeetCode/tree/main/1701-average-waiting-time/) | Medium |
+| [1929-concatenation-of-array](https://github.com/Ayushverma6157/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Ayushverma6157/LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 ## Math
 | Problem Name | Difficulty |
