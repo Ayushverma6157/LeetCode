@@ -10,6 +10,7 @@
 | [0040-combination-sum-ii](https://github.com/Ayushverma6157/LeetCode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Ayushverma6157/LeetCode/tree/main/0064-minimum-path-sum/) | Medium |
 | [0066-plus-one](https://github.com/Ayushverma6157/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0075-sort-colors](https://github.com/Ayushverma6157/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/Ayushverma6157/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/Ayushverma6157/LeetCode/tree/main/0090-subsets-ii/) | Medium |
 | [0169-majority-element](https://github.com/Ayushverma6157/LeetCode/tree/main/0169-majority-element/) | Easy |
@@ -109,6 +110,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/Ayushverma6157/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/Ayushverma6157/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Ayushverma6157/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Ayushverma6157/LeetCode/tree/main/0242-valid-anagram/) | Easy |
@@ -117,6 +119,7 @@
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/Ayushverma6157/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Ayushverma6157/LeetCode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 ## Polygons
 | Problem Name | Difficulty |
@@ -153,6 +156,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0027-remove-element](https://github.com/Ayushverma6157/LeetCode/tree/main/0027-remove-element/) | Easy |
+| [0075-sort-colors](https://github.com/Ayushverma6157/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0321-create-maximum-number](https://github.com/Ayushverma6157/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
@@ -250,4 +254,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0912-sort-an-array](https://github.com/Ayushverma6157/LeetCode/tree/main/0912-sort-an-array/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Ayushverma6157/LeetCode/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
