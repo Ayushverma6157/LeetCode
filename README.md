@@ -16,6 +16,7 @@
 | [0169-majority-element](https://github.com/Ayushverma6157/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0198-house-robber](https://github.com/Ayushverma6157/LeetCode/tree/main/0198-house-robber/) | Medium |
 | [0217-contains-duplicate](https://github.com/Ayushverma6157/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/Ayushverma6157/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/Ayushverma6157/LeetCode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0321-create-maximum-number](https://github.com/Ayushverma6157/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0322-coin-change](https://github.com/Ayushverma6157/LeetCode/tree/main/0322-coin-change/) | Medium |
@@ -109,6 +110,7 @@
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/Ayushverma6157/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/Ayushverma6157/LeetCode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Ayushverma6157/LeetCode/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Sorting
