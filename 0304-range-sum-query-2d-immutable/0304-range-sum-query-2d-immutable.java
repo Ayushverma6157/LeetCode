@@ -1,21 +1,12 @@
 class NumMatrix {
-    int[][] am;
+    int[][] pref;
     public NumMatrix(int[][] matrix) {
-        am=new int[matrix.length][matrix[0].length];
-        for(int i=0;i<matrix.length;i++){
-            for(int j=0;j<matrix[0].length;j++){
-                am[i][j]=matrix[i][j];
-            }
-        }
+        pref=new int[matrix.length+1][matrix[0].length+1];
+        for(int i=1;i<pref.length;i++) for(int j=1;j<pref[0].length;j++) pref[i][j]=matrix[i-1][j-1]+pref[i][j-1]+pref[i-1][j]-pref[i-1][j-1];
     }
+    
     public int sumRegion(int row1, int col1, int row2, int col2) {
-        int sum=0;
-        for(int i=row1;i<=row2;i++){
-            for(int j=col1;j<=col2;j++){
-                sum+=am[i][j];
-            }
-        }
-        return sum;
+        return pref[row2+1][col2+1]-pref[row1][col2+1]-pref[row2+1][col1]+pref[row1][col1];
     }
 }
 
