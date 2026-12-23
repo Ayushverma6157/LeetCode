@@ -21,7 +21,6 @@ class Solution {
         int ans=0;
         while(!q.isEmpty()){
             int size=q.size();
-            int sum=0;
             for(int i=0;i<size;i++){
                 TreeNode temp=q.poll();
                 if(i==0) ans=temp.val;
