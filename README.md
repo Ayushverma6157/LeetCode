@@ -93,6 +93,7 @@
 | [0429-n-ary-tree-level-order-traversal](https://github.com/Ayushverma6157/LeetCode/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ayushverma6157/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ayushverma6157/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [1302-deepest-leaves-sum](https://github.com/Ayushverma6157/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +104,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Ayushverma6157/LeetCode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ayushverma6157/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ayushverma6157/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [1302-deepest-leaves-sum](https://github.com/Ayushverma6157/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,6 +119,7 @@
 | [0429-n-ary-tree-level-order-traversal](https://github.com/Ayushverma6157/LeetCode/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ayushverma6157/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ayushverma6157/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [1302-deepest-leaves-sum](https://github.com/Ayushverma6157/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -129,6 +132,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Ayushverma6157/LeetCode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Ayushverma6157/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ayushverma6157/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [1302-deepest-leaves-sum](https://github.com/Ayushverma6157/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
